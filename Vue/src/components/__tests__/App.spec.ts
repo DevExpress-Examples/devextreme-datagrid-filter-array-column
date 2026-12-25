@@ -8,4 +8,9 @@ describe('App', () => {
     expect(wrapper.text()).toContain('Local Data');
     expect(wrapper.text()).toContain('Remote Data');
   });
+
+  it('renders the DevExtreme widget', () => {
+    const wrapper = mount(App);
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
+  });
 });
