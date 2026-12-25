@@ -1,5 +1,6 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxDataGridModule, type DxDataGridTypes } from 'devextreme-angular/ui/data-grid';
+import { Component } from '@angular/core';
+import { DxDataGridModule } from 'devextreme-angular';
+import type { DxDataGridTypes } from 'devextreme-angular/ui/data-grid';
 import { categories, products, simpleProducts, Category } from '../../data';
 import { DataSourceOptions } from 'devextreme-angular/common/data';
 
@@ -7,7 +8,6 @@ import { DataSourceOptions } from 'devextreme-angular/common/data';
   selector: 'app-data-grid-local',
   imports: [DxDataGridModule],
   templateUrl: './data-grid-local.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
 })
 export class DataGridLocalComponent {
   categories = categories;

@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { DxDataGridModule } from 'devextreme-angular/ui/data-grid';
+import { DxDataGridModule } from 'devextreme-angular';
 import { createStore } from 'devextreme-aspnet-data-nojquery';
 
 interface RemoteProduct {

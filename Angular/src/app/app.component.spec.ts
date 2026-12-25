@@ -22,4 +22,10 @@ describe('AppComponent', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('dx-tab-panel')).toBeTruthy();
   });
+
+  it('should render the DevExtreme widget', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    expect((fixture.nativeElement as HTMLElement).querySelector('.dx-widget')).toBeTruthy();
+  });
 });
